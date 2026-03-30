@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">My City: Da Nang</string>
+    <string name="back_button">Back</string>
+    <string name="select_category">Select a Category</string>
+    <string name="select_place">Select a Place to view details</string>
+
+    <string name="category_bridges">Bridges</string>
+    <string name="category_beaches">Beaches</string>
+    <string name="category_culture">Culture &amp; History</string>
+
+    <string name="place_dragon_bridge">Dragon Bridge</string>
+    <string name="place_han_river_bridge">Han River Bridge</string>
+    <string name="place_my_khe_beach">My Khe Beach</string>
+    <string name="place_non_nuoc_beach">Non Nuoc Beach</string>
+    <string name="place_marble_mountains">Marble Mountains</string>
+    <string name="place_linh_ung_pagoda">Linh Ung Pagoda</string>
+
+    <string name="desc_dragon_bridge">An iconic bridge shaped like a golden dragon. It breathes fire and water on weekend nights.</string>
+    <string name="desc_han_river_bridge">The first swing bridge in Vietnam, illuminated beautifully at night.</string>
+    <string name="desc_my_khe_beach">Voted as one of the most attractive beaches on the planet with smooth white sand.</string>
+    <string name="desc_non_nuoc_beach">A tranquil beach located right at the foot of the magnificent Marble Mountains.</string>
+    <string name="desc_marble_mountains">A cluster of five marble and limestone hills with caves, tunnels, and Buddhist sanctuaries.</string>
+    <string name="desc_linh_ung_pagoda">Home to the tallest Lady Buddha statue in Vietnam, offering stunning ocean views.</string>
+</resources>
